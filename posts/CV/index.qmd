@@ -1,0 +1,177 @@
+---
+title: "Jesus Javier Biurrun Bandala"
+subtitle: "Curriculum Vitae"
+author: "Jesus Javier Biurrun Bandala"
+date: last-modified
+categories:
+  - CV
+  - Resources
+draft: false
+description: "Professional curriculum vitae including experience in business analytics, consulting, and project management."
+format:
+  html:
+    toc: true
+    toc-location: left
+    css: ../../styles.css    # CHANGED: relative path to root
+    page-layout: full
+  pdf:
+    documentclass: article
+    fontsize: 11pt
+    geometry: margin=1in
+    colorlinks: true
+  docx:
+    toc: true
+date-format: "MMMM YYYY"
+---
+
+::: {.contact-info}
+**Email:** jesus_biurrun@hotmail.com | **Phone:** +61 450 321 454 | **Location:** Melbourne, VIC 3004  
+**LinkedIn:** [linkedin.com/in/jesus-biurrun](https://www.linkedin.com/in/jesus-biurrun/) | **GitHub:** [github.com/SlothGodCh](https://github.com/SlothGodCh)
+:::
+
+---
+
+## Professional Summary
+
+Master's student in Business Analytics at Monash University with consulting experience delivering data-driven solutions and project management for multinational clients. Skilled in financial modelling, advanced Excel (pivot tables, macros, forecasting), and CRM systems, with a strong foundation in Agile and Waterfall methodologies. Experienced in preparing project reports, managing budgets, and coordinating cross-functional teams across regions. Certified Six Sigma Black Belt and CAPM, with a proven ability to support end-to-end project delivery, stakeholder engagement, and continuous improvement.
+
+---
+
+## Skills
+
+### Data Analytics & Programming
+- **Tools:** Power BI, SQL, R, Python
+- **Applications:** Data manipulation, analysis, data governance, data migration, automation
+
+### Consulting & Strategy
+- Business Analytics, Process Optimisation, Category Strategy, Market Intelligence, Digital Transformation
+
+### Advanced Excel
+- Expertise in data analysis, financial modeling, and complex reporting using pivot tables, macros, and advanced formulas
+
+### Project Management
+- End-to-end project management ensuring on-time delivery and cross-team collaboration
+- Certified Associate in Project Management (CAPM) by PMI
+
+### Process & Change Management
+- Lean Six Sigma Black Belt
+- Process optimization, stakeholder engagement, change management frameworks
+
+### UX & Research
+- Wireframing, competitive analysis, customer workshops, survey design
+
+### Agile Delivery & Product Management
+- JIRA, Confluence, user stories, backlog refinement, product requirements documents (PRDs), GTM strategies
+
+### Languages
+- **Spanish** (Native), **English** (Native), **French** (Advanced), **German** (Intermediate), **Italian** (Intermediate), **Portuguese** (Conversational)
+
+---
+
+## Education
+
+### Master's in Business Analytics
+**Monash University** | Melbourne, Australia | December 2026 (In Progress)
+
+### Bachelor's in Chemical Engineering
+**Minor in Business Management**  
+**Monterrey Institute of Technology and Higher Education (ITESM)** | Mexico | December 2022
+
+---
+
+## Professional Experience
+
+### Consulting Associate
+**GEP Consulting** | Mexico City, Mexico | 2022 – 2025
+
+GEP is a consulting firm offering software, strategy, and managed services to help enterprises transform their procurement and supply chain operations with AI.
+
+**Internal Promotion:**
+
+- Led cross-functional teams across North and Latin America in restructuring and implementing procurement processes, applying change management to drive adoption and efficiency
+- Developed sourcing strategies leveraging advanced analytics and Agile delivery practices, achieving measurable supply chain optimization
+- Applied AI and ML tools (GEP SMART, Power BI) to forecast trends, supporting product and process innovation
+- Facilitated UX-focused workshops and requirements gathering sessions to align stakeholders and create actionable solutions
+- Designed dashboards and reports to strengthen data governance and decision-making
+- Facilitated client workshops and cross-departmental meetings to ensure buy-in for innovative solutions, aligning with stakeholder objectives and strategic goals
+
+### Consulting Analyst
+**GEP Consulting** | Mexico City, Mexico | 2022 – 2023
+
+- Analyzed large datasets to identify procurement savings for leading retail companies, presenting actionable recommendations to senior management
+- Key accounts: Walmart, Johnson & Johnson, Bayer
+- Developed and implemented eAuction strategies, optimizing procurement operations and delivering cost reductions aligned with fluctuating market conditions
+- Conducted risk analysis for a transatlantic pharmaceutical firm, deploying mitigation strategies to address key risks and capitalize on opportunities
+- Leveraged market intelligence to create and refine category strategies, contributing to significant improvements in client savings
+
+**Key Achievements:**
+
+- Increased eAuction results by 15%, leading to 1.1 BMXN in savings and 10% improvement in stakeholder management (2024)
+- Reduced procurement process turnaround from 52 days to 7 days for three key events, providing substantial and immediate savings for the client
+
+---
+
+## Leadership & Involvement
+
+### Committee Member, CAG in Business Development
+**GEP Consulting** | January 2023 – 2025
+
+- Actively contributed to strategic planning with a focus on business development initiatives and growth opportunities
+- Conducted market research and trend analysis, developing strategies and providing insights on global market developments
+- Supported the company's competitive positioning and long-term growth objectives
+
+### Member, GEP SPORTS
+**GEP Consulting** | September 2022 – 2025
+
+- Partnered with internal HR team to design and implement initiatives promoting physical activity
+- Led weekly sports events that strengthened team cohesion and supported employee well-being
+- Established sports leagues and workplace challenges, fostering inclusivity and enhancing employee engagement
+
+### Member, GEP Social Committee
+**GEP Consulting** | September 2022 – 2025
+
+- Coordinated social events and off-site activities that strengthened team relationships and built networks across departments
+- Developed initiatives providing valuable networking opportunities in relaxed settings
+- Fostered cross-functional collaboration and promoted a more connected workplace culture
+
+### Student Leadership (University)
+
+**Member, IMEF University Society** | 2019 – 2020
+
+- Coordinated event planning, secured high-profile speakers, and collaborated across teams to deliver successful events
+
+**Finance Department, SALIQ** | 2018 – 2019
+
+- Managed budgets efficiently and strengthened sponsorship networks to enhance funding
+
+---
+
+## Certifications
+
+- **Artificial Intelligence and Machine Learning**: AI for Future Professionals 2024, Santander Open Academy, 2024
+- **Six Sigma Black Belt**, University of Georgia, 2024
+- **Leadership Development for Engineers**, Rice University, 2024
+- **Engineering Project Management**, Rice University, 2024
+- **Leverage Data Science for a More Agile Supply Chain**, UCI, 2024
+- **Certified Associate in Project Management (CAPM)**, Project Management Institute, 2022
+- **Internal Auditor Certificate ISO 22000:2018 and ISO 9001:2015**, Applus, 2022
+
+---
+
+## References
+
+Available upon request
+
+---
+
+::: {.download-section}
+### Download This CV
+
+- [Download PDF](index.pdf){.btn-download download="CV_Jesus_Biurrun.pdf"}
+- [Download Word](index.docx){.btn-download download="CV_Jesus_Biurrun.docx"}
+
+:::
+
+---
+
+*Last updated: October 2025*

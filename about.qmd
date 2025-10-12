@@ -1,13 +1,82 @@
 ---
-title: "About"
+title: "Jesus Javier Biurrun Bandala"
 image: profile.jpg
 about:
   template: jolla
+  image-width: 15em
+  image-shape: round
   links:
     - icon: github
       text: Github
-      href: https://github.com/etc5523-2022
+      href: https://github.com/SlothGodCh
+      aria-label: GitHub Profile
+    - icon: linkedin
+      text: LinkedIn
+      href: https://www.linkedin.com/in/jesus-biurrun/
+      aria-label: LinkedIn Profile
+    - icon: envelope
+      text: Email
+      href: mailto:jesus_biurrun@hotmail.com
+      aria-label: Email Contact
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+---
+
+# About Me
+
+I am a **Master of Business Analytics student** at [Monash University](https://www.monash.edu/) based in Melbourne, with a background in consulting and quantitative analysis. My academic journey began with a Bachelors in Chemical Engineering and a minor in Business Management from the Monterrey Institute of Technology in Mexico. My professional experience spans business analytics, financial modeling, and project management for multinational clients.
+
+I have worked at **GEP Consulting**, delivering data-driven solutions that optimize procurement and supply chain operations across North and Latin America. I specialize in financial modeling, advanced analytics, and project coordination, applying Agile and Waterfall methodologies to complex business challenges.
+
+## Skills & Expertise
+
+- **Programming & Analytics:** Power BI, SQL, R, Python for data manipulation, automation, and insight generation
+- **Consulting Strategy:** Category strategy, process optimization, digital transformation
+- **Advanced Excel:** Pivot tables, macros, forecasting, and complex reporting
+- **Project Management:** Lean Six Sigma Black Belt, certified CAPM, cross-functional leadership and stakeholder engagement
+- **Languages:** Spanish (Native), English (Native), French (Advanced), German (Intermediate), Italian (Intermediate), Portuguese (Conversational)
 
 ---
 
-This is a blog template for the ETC5523 Communicating with Data assessment at Monash University.
+## Professional Experience
+
+**Consulting Associate, GEP Consulting, Mexico City (2022–2025)**
+
+- Led cross-functional teams restructuring procurement processes and implementing change management
+- Developed sourcing strategies using AI, ML, and advanced analytics
+- Facilitated client workshops and UX-focused solutions, strengthening data governance and stakeholder alignment
+- Achieved significant savings and optimization for clients such as Walmart, Johnson & Johnson, and Bayer
+
+**Leadership & Initiative**
+
+- Committee member in business development for strategic growth
+- Organized sports leagues and wellness initiatives promoting team cohesion
+- Actively participated in student and professional councils, developing events, securing speakers, and leading sponsorship
+
+---
+
+## Education
+
+- **Masters in Business Analytics**, Monash University, Melbourne (Dec 2026, In Progress)
+- **Bachelors in Chemical Engineering**, Minor in Business Management, Monterrey Institute of Technology, Mexico (Dec 2022)
+
+---
+
+## Certifications
+
+- Lean Six Sigma Black Belt (University of Georgia, 2024)
+- Certified Associate in Project Management CAPM (PMI, 2022)
+- Artificial Intelligence & Machine Learning (Santander Open Academy, 2024)
+- Leadership Development for Engineers (Rice University, 2024)
+- Engineering Project Management (Rice University, 2024)
+- Internal Auditor Certificate ISO 22000:2018 and ISO 9001:2015 (Applus, 2022)
+
+---
+
+## What I'm Exploring Next
+
+- Advanced business analytics with R, Python, and Quarto
+- Publishing high-quality, reproducible reports
+- Building collaborative, transparent workflows to empower data-driven decision making

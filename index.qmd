@@ -1,5 +1,6 @@
 ---
-title: "ETC5523 Blog Assessment"
+title: "Jesus Javier Biurrun Bandala"
+subtitle: "Transforming data into strategic insights through analytics and consulting"
 listing:
   contents: posts
   sort: "date desc"
@@ -9,6 +10,7 @@ listing:
   filter-ui: false
 page-layout: full
 title-block-banner: true
+format: 
+    html:
+        css: styles.css
 ---
-
-

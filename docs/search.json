@@ -1,0 +1,268 @@
+[
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "",
+    "text": "Healthcare-associated infections (HAIs) represent a massive challenge to public health systems worldwide, leading to prolonged hospital stays, increased costs, and significant morbidity and mortality. Quantifying this burden is crucial for evidence-based policymaking, often using metrics like the Disability-Adjusted Life Year (DALY), which combines years lived with illness and years lost due to early death (Zacher et al. 2019).\nWhile Germany is often associated with high standards of care, analysis reveals a concerning paradox: Germany faces a higher national burden of HAIs than the EU/EEA average, despite having lower prevalence rates within its hospitals (Zacher et al. 2019)."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#introduction",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#introduction",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "",
+    "text": "Healthcare-associated infections (HAIs) represent a massive challenge to public health systems worldwide, leading to prolonged hospital stays, increased costs, and significant morbidity and mortality. Quantifying this burden is crucial for evidence-based policymaking, often using metrics like the Disability-Adjusted Life Year (DALY), which combines years lived with illness and years lost due to early death (Zacher et al. 2019).\nWhile Germany is often associated with high standards of care, analysis reveals a concerning paradox: Germany faces a higher national burden of HAIs than the EU/EEA average, despite having lower prevalence rates within its hospitals (Zacher et al. 2019)."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#the-numbers-behind-the-burden",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#the-numbers-behind-the-burden",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "The Numbers Behind the Burden",
+    "text": "The Numbers Behind the Burden\nA 2019 analysis by Zacher et al. (2019), using a new methodology implemented in the BHAI R package, provided the first comprehensive estimates of the burden of five key HAIs in Germany based on 2011 data. As illustrated in Chart 1, the relationship between infection frequency and mortality reveals important patterns for prioritizing intervention strategies.\nThe sheer scale of the burden for Germany in 2011 was significant:\n\nCases: Approximately 478,000 cases\nDeaths: Approximately 16,200 attributable deaths\n\nDALYs: Approximately 249,000 DALYs\n\nWhen compared per capita to the EU/EEA average, the health loss is clear: Germany’s burden was estimated at 308.2 DALYs per 100,000 population, slightly higher than the EU/EEA average of 290.0 DALYs per 100,000 (Zacher et al. 2019). Overall, Germany’s rates were 1.27 times higher for incidence and 1.29 times higher for deaths compared to the EU/EEA average, as demonstrated in Chart 2.\n\n\n\n\n\n\nChart 1: Annual number of healthcare-associated infections plotted against the annual number of attributable deaths for five types of healthcare-associated infections in Germany, 2011. Bubble sizes are proportional to annual numbers of DALYs. BSI: healthcare-associated primary bloodstream infection; CDI: healthcare-associated Clostridioides difficile infection; DALY: disability-adjusted life year; HAI: healthcare-associated infection; HAP: healthcare-associated pneumonia; SSI: surgical site infection; UTI: healthcare-associated urinary tract infection. Data source: Zacher et al. (2019).\n\n\n\n\n\n\n\n\n\nChart 2: Annual burden of five types of healthcare-associated infections with (A) attributable deaths per 100,000 population and (B) disability-adjusted life years per 100,000 population, Germany vs EU/EEA, 2011-2012. German PPS results shown in darker bars, ECDC PPS (EU/EEA) results in lighter bars. Error bars indicate 95% uncertainty intervals. Data source: Zacher et al. (2019).\n\n\n\nChart 2 demonstrates that while Germany and the EU/EEA show similar patterns in infection-specific mortality and morbidity, Germany’s absolute burden per capita is consistently higher across most infection types. Healthcare-Associated Pneumonia (HAP) emerges as the leading contributor to both deaths and DALYs."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#the-paradox-explained-systemic-drivers",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#the-paradox-explained-systemic-drivers",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "The Paradox Explained: Systemic Drivers",
+    "text": "The Paradox Explained: Systemic Drivers\nHow can Germany have effective infection prevention and control (IPC) within hospitals, resulting in a relatively low HAI prevalence, yet still suffer a high national burden?\nThe answer lies in systemic factors: Germany’s unusually high number of hospitalizations and curative care beds (Zacher et al. 2019).\nThe scaling effect is critical here. Germany possesses the highest number of curative beds in Europe and the second largest number of hospitalised patients per 1,000 population among 34 Organisation for Economic Co-operation and Development (OECD) countries. While hygiene measures may keep prevalence rates low among hospitalised patients, the massive volume of patients undergoing care amplifies the impact of HAIs across the total population.\n\nReducing in-hospital infection prevalence alone does not guarantee a lower national burden when hospitalisation volumes remain among the highest in Europe."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#identifying-the-biggest-threats",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#identifying-the-biggest-threats",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "Identifying the Biggest Threats",
+    "text": "Identifying the Biggest Threats\nNot all HAIs contribute equally to the national burden. The severity mix is crucial in explaining the overall DALY distribution, as clearly visualized in Chart 1.\nAs shown in Chart 1, the relationship between infection frequency and mortality reveals important patterns for prioritizing intervention strategies.\n\nUrinary Tract Infections (UTIs)\nUTIs were the most frequent infections recorded, accounting for 45% of all cases (Zacher et al. 2019). However, they drove a lower share of deaths and DALYs compared to other types, illustrating their lower mortality risk. The large bubble positioned at the bottom right of Chart 1 shows the high incidence but relatively low mortality of UTIs. Efforts have been made since 2011 to prevent catheter-associated UTIs and enhance antibiotic stewardship.\n\n\nHigh-Impact Infections (HAP & BSI)\nHealthcare-Associated Pneumonia (HAP) and Bloodstream Infections (BSI) are the biggest drivers of mortality and DALYs. These two infection types accounted for 51% of the overall DALY burden, despite making up only 28% of the estimated total number of HAI cases (Zacher et al. 2019). In Chart 1, HAP and BSI appear in the upper left quadrant, indicating their high mortality relative to their frequency.\n\n\nOther Significant Risks\nClostridioides difficile infection (CDI) is also a major contributor, known for causing severe outcomes, particularly in older adults (Zacher et al. 2019). The smaller bubble representing CDI in Chart 1 shows moderate frequency but significant mortality impact."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#strategic-recommendations",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#strategic-recommendations",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "Strategic Recommendations",
+    "text": "Strategic Recommendations\nGermany’s experience highlights that policy efforts must be dual-pronged to reduce the overall population-level impact of HAIs (Zacher et al. 2019):\n\nTarget High-Impact Infections: Enhance infection prevention and control measures specifically focused on high-mortality infections like HAP and BSI, as identified in Chart 1 and Chart 2.\nAddress Systemic Drivers: Reduce avoidable hospital admissions, particularly for high-risk patient groups, to weaken the scaling link between hospital prevalence and national burden.\nInvest in Data: Strengthen national surveillance and transparency to continuously track DALYs and refine policy."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#conclusion",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#conclusion",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "Conclusion",
+    "text": "Conclusion\nBy addressing both clinical hygiene and system-level utilization patterns, Germany, and other countries facing similar challenges, can significantly reduce the strain that preventable hospital infections place on patients and the healthcare system. The paradox demonstrated in Chart 2 shows that excellence in hospital-level infection control must be complemented by thoughtful healthcare system design to achieve optimal population health outcomes.\nThe bubble chart visualization in Chart 1 provides a powerful tool for understanding the trade-offs between infection frequency and severity, enabling evidence-based prioritization of prevention resources toward the infections that contribute most to the overall disease burden."
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/FirstPost-20251012.html#references",
+    "href": "posts/FirstPost-20251012/FirstPost-20251012.html#references",
+    "title": "Germany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk",
+    "section": "References",
+    "text": "References\n\n\nZacher, Benedikt, Sebastian Haller, Niklas Willrich, Jörg Walter, Muna Abu Sin, Alessandro Cassini, Robert Kohlmann, Dominique Plachouras, and Tim Eckmanns. 2019. “Application of a New Methodology and R Package Reveals a High Burden of Healthcare-Associated Infections (HAI) in Germany Compared to the EU/EEA, 2011–2012.” Eurosurveillance 24 (46): 1900135. https://doi.org/10.2807/1560-7917.ES.2019.24.46.1900135."
+  },
+  {
+    "objectID": "posts/posts.html",
+    "href": "posts/posts.html",
+    "title": "Posts",
+    "section": "",
+    "text": "Welcome to my collection of blog posts and publications. Here you’ll find analyses on public health, healthcare analytics, and data science topics.\n\n\n\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "I am a Master of Business Analytics student at Monash University based in Melbourne, with a background in consulting and quantitative analysis. My academic journey began with a Bachelors in Chemical Engineering and a minor in Business Management from the Monterrey Institute of Technology in Mexico. My professional experience spans business analytics, financial modeling, and project management for multinational clients.\nI have worked at GEP Consulting, delivering data-driven solutions that optimize procurement and supply chain operations across North and Latin America. I specialize in financial modeling, advanced analytics, and project coordination, applying Agile and Waterfall methodologies to complex business challenges.\n\n\n\nProgramming & Analytics: Power BI, SQL, R, Python for data manipulation, automation, and insight generation\nConsulting Strategy: Category strategy, process optimization, digital transformation\nAdvanced Excel: Pivot tables, macros, forecasting, and complex reporting\nProject Management: Lean Six Sigma Black Belt, certified CAPM, cross-functional leadership and stakeholder engagement\nLanguages: Spanish (Native), English (Native), French (Advanced), German (Intermediate), Italian (Intermediate), Portuguese (Conversational)\n\n\n\n\n\nConsulting Associate, GEP Consulting, Mexico City (2022–2025)\n\nLed cross-functional teams restructuring procurement processes and implementing change management\nDeveloped sourcing strategies using AI, ML, and advanced analytics\nFacilitated client workshops and UX-focused solutions, strengthening data governance and stakeholder alignment\nAchieved significant savings and optimization for clients such as Walmart, Johnson & Johnson, and Bayer\n\nLeadership & Initiative\n\nCommittee member in business development for strategic growth\nOrganized sports leagues and wellness initiatives promoting team cohesion\nActively participated in student and professional councils, developing events, securing speakers, and leading sponsorship\n\n\n\n\n\n\nMasters in Business Analytics, Monash University, Melbourne (Dec 2026, In Progress)\nBachelors in Chemical Engineering, Minor in Business Management, Monterrey Institute of Technology, Mexico (Dec 2022)\n\n\n\n\n\n\nLean Six Sigma Black Belt (University of Georgia, 2024)\nCertified Associate in Project Management CAPM (PMI, 2022)\nArtificial Intelligence & Machine Learning (Santander Open Academy, 2024)\nLeadership Development for Engineers (Rice University, 2024)\nEngineering Project Management (Rice University, 2024)\nInternal Auditor Certificate ISO 22000:2018 and ISO 9001:2015 (Applus, 2022)\n\n\n\n\n\n\nAdvanced business analytics with R, Python, and Quarto\nPublishing high-quality, reproducible reports\nBuilding collaborative, transparent workflows to empower data-driven decision making"
+  },
+  {
+    "objectID": "posts/FirstPost-20251012/welcome/index.html",
+    "href": "posts/FirstPost-20251012/welcome/index.html",
+    "title": "Welcome To My Blog Template",
+    "section": "",
+    "text": "This is the first post in a Quarto blog. Welcome!"
+  },
+  {
+    "objectID": "about.html#skills",
+    "href": "about.html#skills",
+    "title": "About Me",
+    "section": "",
+    "text": "Programming & Analytics: Power BI, SQL, R, Python for data manipulation, automation, and insight generation\nConsulting Strategy: Category strategy, process optimization, digital transformation\nAdvanced Excel: Pivot tables, macros, forecasting, and complex reporting\nProject Management: Lean Six Sigma Black Belt, certified CAPM, cross-functional leadership and stakeholder engagement\nLanguages: Spanish (Native), English (Native), French (Advanced), German (Intermediate), Italian (Intermediate), Portuguese (Conversational)"
+  },
+  {
+    "objectID": "about.html#professional-experience",
+    "href": "about.html#professional-experience",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Consulting Associate, GEP Consulting, Mexico City (2022–2025)\n\nLed cross-functional teams restructuring procurement processes and implementing change management\nDeveloped sourcing strategies using AI, ML, and advanced analytics\nFacilitated client workshops and UX-focused solutions, strengthening data governance and stakeholder alignment\nAchieved significant savings and optimization for clients such as Walmart, Johnson & Johnson, and Bayer\n\nLeadership & Initiative\n\nCommittee member in business development for strategic growth\nOrganized sports leagues and wellness initiatives promoting team cohesion\nActively participated in student and professional councils, developing events, securing speakers, and leading sponsorship"
+  },
+  {
+    "objectID": "about.html#education",
+    "href": "about.html#education",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Masters in Business Analytics, Monash University, Melbourne (Dec 2026, In Progress)\nBachelors in Chemical Engineering, Minor in Business Management, Monterrey Institute of Technology, Mexico (Dec 2022)"
+  },
+  {
+    "objectID": "about.html#certifications",
+    "href": "about.html#certifications",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Lean Six Sigma Black Belt (University of Georgia, 2024)\nCertified Associate in Project Management CAPM (PMI, 2022)\nArtificial Intelligence & Machine Learning (Santander Open Academy, 2024)\nLeadership Development for Engineers (Rice University, 2024)\nEngineering Project Management (Rice University, 2024)\nInternal Auditor Certificate ISO 22000:2018 and ISO 9001:2015 (Applus, 2022)"
+  },
+  {
+    "objectID": "about.html#what-im-exploring-next",
+    "href": "about.html#what-im-exploring-next",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Advanced business analytics with R, Python, and Quarto\nPublishing high-quality, reproducible reports\nBuilding collaborative, transparent workflows to empower data-driven decision making"
+  },
+  {
+    "objectID": "about.html#contact",
+    "href": "about.html#contact",
+    "title": "About Me",
+    "section": "",
+    "text": "For collaboration or consulting, reach me at:\n\n\n\n\n\n\njesusbiurrun@hotmail.com\n\n\n\n\n\n\n\nLinkedIn: Jesus Biurrun\n\n\n\n\n\n\n\nGitHub: SlothGodCh"
+  },
+  {
+    "objectID": "posts.html",
+    "href": "posts.html",
+    "title": "Posts & Resources",
+    "section": "",
+    "text": "My complete CV is available in multiple formats for your convenience:\n\n\n  View Online (HTML)    Download PDF    Download Word    View Source (.qmd)"
+  },
+  {
+    "objectID": "about.html#skills-expertise",
+    "href": "about.html#skills-expertise",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Programming & Analytics: Power BI, SQL, R, Python for data manipulation, automation, and insight generation\nConsulting Strategy: Category strategy, process optimization, digital transformation\nAdvanced Excel: Pivot tables, macros, forecasting, and complex reporting\nProject Management: Lean Six Sigma Black Belt, certified CAPM, cross-functional leadership and stakeholder engagement\nLanguages: Spanish (Native), English (Native), French (Advanced), German (Intermediate), Italian (Intermediate), Portuguese (Conversational)"
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Jesus Javier Biurrun Bandala\n\n\nCurriculum Vitae\n\n\n\nCV\n\nResources\n\n\n\nProfessional curriculum vitae including experience in business analytics, consulting, and project management.\n\n\n\n\n\nOct 12, 2025\n\n\nJesus Javier Biurrun Bandala\n\n\n\n\n\n\n\n\n\n\n\n\nGermany’s Hospital Infection Paradox: Why Lower Prevalence Means Higher National Risk\n\n\n\n\n\n\nPublic Health\n\nHealthcare Analytics\n\nData Science\n\nEurope\n\n\n\nAnalysis reveals Germany faces a higher national burden of healthcare-associated infections than the EU/EEA average, despite lower hospital prevalence rates.\n\n\n\n\n\nOct 12, 2025\n\n\nJesus Javier Biurrun Bandala\n\n\n\n\n\n\n\n\n\n\n\n\nWelcome To My Blog Template\n\n\n\n\n\n\nnews\n\n\n\n\n\n\n\n\n\nJul 18, 2022\n\n\nEmi Tanaka\n\n\n\n\n\nNo matching items"
+  },
+  {
+    "objectID": "posts/CV/CV.html",
+    "href": "posts/CV/CV.html",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Email: jesus_biurrun@hotmail.com | Phone: +61 450 321 454 | Location: Melbourne, VIC 3004\nLinkedIn: linkedin.com/in/jesus-biurrun | GitHub: github.com/SlothGodCh"
+  },
+  {
+    "objectID": "posts/CV/CV.html#professional-summary",
+    "href": "posts/CV/CV.html#professional-summary",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Professional Summary",
+    "text": "Professional Summary\nMaster’s student in Business Analytics at Monash University with consulting experience delivering data-driven solutions and project management for multinational clients. Skilled in financial modelling, advanced Excel (pivot tables, macros, forecasting), and CRM systems, with a strong foundation in Agile and Waterfall methodologies. Experienced in preparing project reports, managing budgets, and coordinating cross-functional teams across regions. Certified Six Sigma Black Belt and CAPM, with a proven ability to support end-to-end project delivery, stakeholder engagement, and continuous improvement."
+  },
+  {
+    "objectID": "posts/CV/CV.html#skills",
+    "href": "posts/CV/CV.html#skills",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Skills",
+    "text": "Skills\n\nData Analytics & Programming\n\nTools: Power BI, SQL, R, Python\nApplications: Data manipulation, analysis, data governance, data migration, automation\n\n\n\nConsulting & Strategy\n\nBusiness Analytics, Process Optimisation, Category Strategy, Market Intelligence, Digital Transformation\n\n\n\nAdvanced Excel\n\nExpertise in data analysis, financial modeling, and complex reporting using pivot tables, macros, and advanced formulas\n\n\n\nProject Management\n\nEnd-to-end project management ensuring on-time delivery and cross-team collaboration\nCertified Associate in Project Management (CAPM) by PMI\n\n\n\nProcess & Change Management\n\nLean Six Sigma Black Belt\nProcess optimization, stakeholder engagement, change management frameworks\n\n\n\nUX & Research\n\nWireframing, competitive analysis, customer workshops, survey design\n\n\n\nAgile Delivery & Product Management\n\nJIRA, Confluence, user stories, backlog refinement, product requirements documents (PRDs), GTM strategies\n\n\n\nLanguages\n\nSpanish (Native), English (Native), French (Advanced), German (Intermediate), Italian (Intermediate), Portuguese (Conversational)"
+  },
+  {
+    "objectID": "posts/CV/CV.html#education",
+    "href": "posts/CV/CV.html#education",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Education",
+    "text": "Education\n\nMaster’s in Business Analytics\nMonash University | Melbourne, Australia | December 2026 (In Progress)\n\n\nBachelor’s in Chemical Engineering\nMinor in Business Management\nMonterrey Institute of Technology and Higher Education (ITESM) | Mexico | December 2022"
+  },
+  {
+    "objectID": "posts/CV/CV.html#professional-experience",
+    "href": "posts/CV/CV.html#professional-experience",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nConsulting Associate\nGEP Consulting | Mexico City, Mexico | 2022 – 2025\nGEP is a consulting firm offering software, strategy, and managed services to help enterprises transform their procurement and supply chain operations with AI.\nInternal Promotion:\n\nLed cross-functional teams across North and Latin America in restructuring and implementing procurement processes, applying change management to drive adoption and efficiency\nDeveloped sourcing strategies leveraging advanced analytics and Agile delivery practices, achieving measurable supply chain optimization\nApplied AI and ML tools (GEP SMART, Power BI) to forecast trends, supporting product and process innovation\nFacilitated UX-focused workshops and requirements gathering sessions to align stakeholders and create actionable solutions\nDesigned dashboards and reports to strengthen data governance and decision-making\nDeveloped and executed sourcing strategies leveraging advanced analytics, achieving significant supply chain optimization and improved decision-making\nFacilitated client workshops and cross-departmental meetings to ensure buy-in for innovative solutions, aligning with stakeholder objectives and strategic goals\n\n\n\nConsulting Analyst\nGEP Consulting | Mexico City, Mexico | 2022 – 2023\n\nAnalyzed large datasets to identify procurement savings for leading retail companies, presenting actionable recommendations to senior management\nKey accounts: Walmart, Johnson & Johnson, Bayer\nDeveloped and implemented eAuction strategies, optimizing procurement operations and delivering cost reductions aligned with fluctuating market conditions\nConducted risk analysis for a transatlantic pharmaceutical firm, deploying mitigation strategies to address key risks and capitalize on opportunities\nLeveraged market intelligence to create and refine category strategies, contributing to significant improvements in client savings\n\nKey Achievements:\n\nIncreased eAuction results by 15%, leading to 1.1 BMXN in savings and 10% improvement in stakeholder management (2024)\nReduced procurement process turnaround from 52 days to 7 days for three key events, providing substantial and immediate savings for the client"
+  },
+  {
+    "objectID": "posts/CV/CV.html#leadership-involvement",
+    "href": "posts/CV/CV.html#leadership-involvement",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Leadership & Involvement",
+    "text": "Leadership & Involvement\n\nCommittee Member, CAG in Business Development\nGEP Consulting | January 2023 – 2025\n\nActively contributed to strategic planning with a focus on business development initiatives and growth opportunities\nConducted market research and trend analysis, developing strategies and providing insights on global market developments\nSupported the company’s competitive positioning and long-term growth objectives\n\n\n\nMember, GEP SPORTS\nGEP Consulting | September 2022 – 2025\n\nPartnered with internal HR team to design and implement initiatives promoting physical activity\nLed weekly sports events that strengthened team cohesion and supported employee well-being\nEstablished sports leagues and workplace challenges, fostering inclusivity and enhancing employee engagement\n\n\n\nMember, GEP Social Committee\nGEP Consulting | September 2022 – 2025\n\nCoordinated social events and off-site activities that strengthened team relationships and built networks across departments\nDeveloped initiatives providing valuable networking opportunities in relaxed settings\nFostered cross-functional collaboration and promoted a more connected workplace culture\n\n\n\nStudent Leadership (University)\nMember, IMEF University Society | 2019 – 2020\n\nCoordinated event planning, secured high-profile speakers, and collaborated across teams to deliver successful events\n\nFinance Department, SALIQ | 2018 – 2019\n\nManaged budgets efficiently and strengthened sponsorship networks to enhance funding"
+  },
+  {
+    "objectID": "posts/CV/CV.html#certifications",
+    "href": "posts/CV/CV.html#certifications",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Certifications",
+    "text": "Certifications\n\nArtificial Intelligence and Machine Learning: AI for Future Professionals 2024, Santander Open Academy, 2024\nSix Sigma Black Belt, University of Georgia, 2024\nLeadership Development for Engineers, Rice University, 2024\nEngineering Project Management, Rice University, 2024\nLeverage Data Science for a More Agile Supply Chain, UCI, 2024\nCertified Associate in Project Management (CAPM), Project Management Institute, 2022\nInternal Auditor Certificate ISO 22000:2018 and ISO 9001:2015, Applus, 2022"
+  },
+  {
+    "objectID": "posts/CV/CV.html#references",
+    "href": "posts/CV/CV.html#references",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "References",
+    "text": "References\nAvailable upon request\n\nLast updated: r format(Sys.Date(), \"%B %Y\")"
+  },
+  {
+    "objectID": "posts/CV/index.html",
+    "href": "posts/CV/index.html",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "",
+    "text": "Email: jesus_biurrun@hotmail.com | Phone: +61 450 321 454 | Location: Melbourne, VIC 3004\nLinkedIn: linkedin.com/in/jesus-biurrun | GitHub: github.com/SlothGodCh"
+  },
+  {
+    "objectID": "posts/CV/index.html#professional-summary",
+    "href": "posts/CV/index.html#professional-summary",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Professional Summary",
+    "text": "Professional Summary\nMaster’s student in Business Analytics at Monash University with consulting experience delivering data-driven solutions and project management for multinational clients. Skilled in financial modelling, advanced Excel (pivot tables, macros, forecasting), and CRM systems, with a strong foundation in Agile and Waterfall methodologies. Experienced in preparing project reports, managing budgets, and coordinating cross-functional teams across regions. Certified Six Sigma Black Belt and CAPM, with a proven ability to support end-to-end project delivery, stakeholder engagement, and continuous improvement."
+  },
+  {
+    "objectID": "posts/CV/index.html#skills",
+    "href": "posts/CV/index.html#skills",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Skills",
+    "text": "Skills\n\nData Analytics & Programming\n\nTools: Power BI, SQL, R, Python\nApplications: Data manipulation, analysis, data governance, data migration, automation\n\n\n\nConsulting & Strategy\n\nBusiness Analytics, Process Optimisation, Category Strategy, Market Intelligence, Digital Transformation\n\n\n\nAdvanced Excel\n\nExpertise in data analysis, financial modeling, and complex reporting using pivot tables, macros, and advanced formulas\n\n\n\nProject Management\n\nEnd-to-end project management ensuring on-time delivery and cross-team collaboration\nCertified Associate in Project Management (CAPM) by PMI\n\n\n\nProcess & Change Management\n\nLean Six Sigma Black Belt\nProcess optimization, stakeholder engagement, change management frameworks\n\n\n\nUX & Research\n\nWireframing, competitive analysis, customer workshops, survey design\n\n\n\nAgile Delivery & Product Management\n\nJIRA, Confluence, user stories, backlog refinement, product requirements documents (PRDs), GTM strategies\n\n\n\nLanguages\n\nSpanish (Native), English (Native), French (Advanced), German (Intermediate), Italian (Intermediate), Portuguese (Conversational)"
+  },
+  {
+    "objectID": "posts/CV/index.html#education",
+    "href": "posts/CV/index.html#education",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Education",
+    "text": "Education\n\nMaster’s in Business Analytics\nMonash University | Melbourne, Australia | December 2026 (In Progress)\n\n\nBachelor’s in Chemical Engineering\nMinor in Business Management\nMonterrey Institute of Technology and Higher Education (ITESM) | Mexico | December 2022"
+  },
+  {
+    "objectID": "posts/CV/index.html#professional-experience",
+    "href": "posts/CV/index.html#professional-experience",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Professional Experience",
+    "text": "Professional Experience\n\nConsulting Associate\nGEP Consulting | Mexico City, Mexico | 2022 – 2025\nGEP is a consulting firm offering software, strategy, and managed services to help enterprises transform their procurement and supply chain operations with AI.\nInternal Promotion:\n\nLed cross-functional teams across North and Latin America in restructuring and implementing procurement processes, applying change management to drive adoption and efficiency\nDeveloped sourcing strategies leveraging advanced analytics and Agile delivery practices, achieving measurable supply chain optimization\nApplied AI and ML tools (GEP SMART, Power BI) to forecast trends, supporting product and process innovation\nFacilitated UX-focused workshops and requirements gathering sessions to align stakeholders and create actionable solutions\nDesigned dashboards and reports to strengthen data governance and decision-making\nFacilitated client workshops and cross-departmental meetings to ensure buy-in for innovative solutions, aligning with stakeholder objectives and strategic goals\n\n\n\nConsulting Analyst\nGEP Consulting | Mexico City, Mexico | 2022 – 2023\n\nAnalyzed large datasets to identify procurement savings for leading retail companies, presenting actionable recommendations to senior management\nKey accounts: Walmart, Johnson & Johnson, Bayer\nDeveloped and implemented eAuction strategies, optimizing procurement operations and delivering cost reductions aligned with fluctuating market conditions\nConducted risk analysis for a transatlantic pharmaceutical firm, deploying mitigation strategies to address key risks and capitalize on opportunities\nLeveraged market intelligence to create and refine category strategies, contributing to significant improvements in client savings\n\nKey Achievements:\n\nIncreased eAuction results by 15%, leading to 1.1 BMXN in savings and 10% improvement in stakeholder management (2024)\nReduced procurement process turnaround from 52 days to 7 days for three key events, providing substantial and immediate savings for the client"
+  },
+  {
+    "objectID": "posts/CV/index.html#leadership-involvement",
+    "href": "posts/CV/index.html#leadership-involvement",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Leadership & Involvement",
+    "text": "Leadership & Involvement\n\nCommittee Member, CAG in Business Development\nGEP Consulting | January 2023 – 2025\n\nActively contributed to strategic planning with a focus on business development initiatives and growth opportunities\nConducted market research and trend analysis, developing strategies and providing insights on global market developments\nSupported the company’s competitive positioning and long-term growth objectives\n\n\n\nMember, GEP SPORTS\nGEP Consulting | September 2022 – 2025\n\nPartnered with internal HR team to design and implement initiatives promoting physical activity\nLed weekly sports events that strengthened team cohesion and supported employee well-being\nEstablished sports leagues and workplace challenges, fostering inclusivity and enhancing employee engagement\n\n\n\nMember, GEP Social Committee\nGEP Consulting | September 2022 – 2025\n\nCoordinated social events and off-site activities that strengthened team relationships and built networks across departments\nDeveloped initiatives providing valuable networking opportunities in relaxed settings\nFostered cross-functional collaboration and promoted a more connected workplace culture\n\n\n\nStudent Leadership (University)\nMember, IMEF University Society | 2019 – 2020\n\nCoordinated event planning, secured high-profile speakers, and collaborated across teams to deliver successful events\n\nFinance Department, SALIQ | 2018 – 2019\n\nManaged budgets efficiently and strengthened sponsorship networks to enhance funding"
+  },
+  {
+    "objectID": "posts/CV/index.html#certifications",
+    "href": "posts/CV/index.html#certifications",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "Certifications",
+    "text": "Certifications\n\nArtificial Intelligence and Machine Learning: AI for Future Professionals 2024, Santander Open Academy, 2024\nSix Sigma Black Belt, University of Georgia, 2024\nLeadership Development for Engineers, Rice University, 2024\nEngineering Project Management, Rice University, 2024\nLeverage Data Science for a More Agile Supply Chain, UCI, 2024\nCertified Associate in Project Management (CAPM), Project Management Institute, 2022\nInternal Auditor Certificate ISO 22000:2018 and ISO 9001:2015, Applus, 2022"
+  },
+  {
+    "objectID": "posts/CV/index.html#references",
+    "href": "posts/CV/index.html#references",
+    "title": "Jesus Javier Biurrun Bandala",
+    "section": "References",
+    "text": "References\nAvailable upon request\n\n\nDownload This CV\n\nDownload PDF\nDownload Word\n\n\n\nLast updated: October 2025"
+  },
+  {
+    "objectID": "posts.html#curriculum-vitae",
+    "href": "posts.html#curriculum-vitae",
+    "title": "Posts & Resources",
+    "section": "",
+    "text": "My complete CV is available in multiple formats for your convenience:\n\n\n  View Online (HTML)    Download PDF    Download Word    View Source (.qmd)"
+  },
+  {
+    "objectID": "posts.html#blog-posts",
+    "href": "posts.html#blog-posts",
+    "title": "Posts & Resources",
+    "section": "Blog Posts",
+    "text": "Blog Posts\nWelcome to my collection of blog posts and publications. Here you’ll find analyses on public health, healthcare analytics, and data science topics."
+  }
+]

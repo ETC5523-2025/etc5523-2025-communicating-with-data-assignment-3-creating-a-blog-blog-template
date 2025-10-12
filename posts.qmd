@@ -1,0 +1,39 @@
+---
+title: "Posts & Resources"
+listing:
+  contents: posts
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: false
+  filter-ui: false
+page-layout: full
+title-block-banner: true
+---
+
+## Curriculum Vitae
+
+My complete CV is available in multiple formats for your convenience:
+
+::: {.cv-download-section}
+<div class="cv-buttons">
+  <a href="posts/CV/index.html" class="btn btn-primary" target="_blank">
+    <i class="bi bi-eye"></i> View Online (HTML)
+  </a>
+  <a href="posts/CV/index.pdf" class="btn btn-success" download="CV_Jesus_Biurrun.pdf">
+    <i class="bi bi-file-pdf"></i> Download PDF
+  </a>
+  <a href="posts/CV/index.docx" class="btn btn-info" download="CV_Jesus_Biurrun.docx">
+    <i class="bi bi-file-word"></i> Download Word
+  </a>
+  <a href="posts/CV/index.qmd" class="btn btn-secondary" download="CV_Jesus_Biurrun.qmd">
+    <i class="bi bi-code-slash"></i> View Source (.qmd)
+  </a>
+</div>
+:::
+
+---
+
+## Blog Posts
+
+Welcome to my collection of blog posts and publications. Here you'll find analyses on public health, healthcare analytics, and data science topics.

@@ -1,0 +1,499 @@
+% Options for packages loaded elsewhere
+% Options for packages loaded elsewhere
+\PassOptionsToPackage{unicode}{hyperref}
+\PassOptionsToPackage{hyphens}{url}
+\PassOptionsToPackage{dvipsnames,svgnames,x11names}{xcolor}
+%
+\documentclass[
+  11pt,
+]{article}
+\usepackage{xcolor}
+\usepackage[margin=1in]{geometry}
+\usepackage{amsmath,amssymb}
+\setcounter{secnumdepth}{-\maxdimen} % remove section numbering
+\usepackage{iftex}
+\ifPDFTeX
+  \usepackage[T1]{fontenc}
+  \usepackage[utf8]{inputenc}
+  \usepackage{textcomp} % provide euro and other symbols
+\else % if luatex or xetex
+  \usepackage{unicode-math} % this also loads fontspec
+  \defaultfontfeatures{Scale=MatchLowercase}
+  \defaultfontfeatures[\rmfamily]{Ligatures=TeX,Scale=1}
+\fi
+\usepackage{lmodern}
+\ifPDFTeX\else
+  % xetex/luatex font selection
+\fi
+% Use upquote if available, for straight quotes in verbatim environments
+\IfFileExists{upquote.sty}{\usepackage{upquote}}{}
+\IfFileExists{microtype.sty}{% use microtype if available
+  \usepackage[]{microtype}
+  \UseMicrotypeSet[protrusion]{basicmath} % disable protrusion for tt fonts
+}{}
+\makeatletter
+\@ifundefined{KOMAClassName}{% if non-KOMA class
+  \IfFileExists{parskip.sty}{%
+    \usepackage{parskip}
+  }{% else
+    \setlength{\parindent}{0pt}
+    \setlength{\parskip}{6pt plus 2pt minus 1pt}}
+}{% if KOMA class
+  \KOMAoptions{parskip=half}}
+\makeatother
+% Make \paragraph and \subparagraph free-standing
+\makeatletter
+\ifx\paragraph\undefined\else
+  \let\oldparagraph\paragraph
+  \renewcommand{\paragraph}{
+    \@ifstar
+      \xxxParagraphStar
+      \xxxParagraphNoStar
+  }
+  \newcommand{\xxxParagraphStar}[1]{\oldparagraph*{#1}\mbox{}}
+  \newcommand{\xxxParagraphNoStar}[1]{\oldparagraph{#1}\mbox{}}
+\fi
+\ifx\subparagraph\undefined\else
+  \let\oldsubparagraph\subparagraph
+  \renewcommand{\subparagraph}{
+    \@ifstar
+      \xxxSubParagraphStar
+      \xxxSubParagraphNoStar
+  }
+  \newcommand{\xxxSubParagraphStar}[1]{\oldsubparagraph*{#1}\mbox{}}
+  \newcommand{\xxxSubParagraphNoStar}[1]{\oldsubparagraph{#1}\mbox{}}
+\fi
+\makeatother
+
+
+\usepackage{longtable,booktabs,array}
+\usepackage{calc} % for calculating minipage widths
+% Correct order of tables after \paragraph or \subparagraph
+\usepackage{etoolbox}
+\makeatletter
+\patchcmd\longtable{\par}{\if@noskipsec\mbox{}\fi\par}{}{}
+\makeatother
+% Allow footnotes in longtable head/foot
+\IfFileExists{footnotehyper.sty}{\usepackage{footnotehyper}}{\usepackage{footnote}}
+\makesavenoteenv{longtable}
+\usepackage{graphicx}
+\makeatletter
+\newsavebox\pandoc@box
+\newcommand*\pandocbounded[1]{% scales image to fit in text height/width
+  \sbox\pandoc@box{#1}%
+  \Gscale@div\@tempa{\textheight}{\dimexpr\ht\pandoc@box+\dp\pandoc@box\relax}%
+  \Gscale@div\@tempb{\linewidth}{\wd\pandoc@box}%
+  \ifdim\@tempb\p@<\@tempa\p@\let\@tempa\@tempb\fi% select the smaller of both
+  \ifdim\@tempa\p@<\p@\scalebox{\@tempa}{\usebox\pandoc@box}%
+  \else\usebox{\pandoc@box}%
+  \fi%
+}
+% Set default figure placement to htbp
+\def\fps@figure{htbp}
+\makeatother
+
+
+
+
+
+\setlength{\emergencystretch}{3em} % prevent overfull lines
+
+\providecommand{\tightlist}{%
+  \setlength{\itemsep}{0pt}\setlength{\parskip}{0pt}}
+
+
+
+ 
+
+
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\AtBeginDocument{%
+\ifdefined\contentsname
+  \renewcommand*\contentsname{Table of contents}
+\else
+  \newcommand\contentsname{Table of contents}
+\fi
+\ifdefined\listfigurename
+  \renewcommand*\listfigurename{List of Figures}
+\else
+  \newcommand\listfigurename{List of Figures}
+\fi
+\ifdefined\listtablename
+  \renewcommand*\listtablename{List of Tables}
+\else
+  \newcommand\listtablename{List of Tables}
+\fi
+\ifdefined\figurename
+  \renewcommand*\figurename{Figure}
+\else
+  \newcommand\figurename{Figure}
+\fi
+\ifdefined\tablename
+  \renewcommand*\tablename{Table}
+\else
+  \newcommand\tablename{Table}
+\fi
+}
+\@ifpackageloaded{float}{}{\usepackage{float}}
+\floatstyle{ruled}
+\@ifundefined{c@chapter}{\newfloat{codelisting}{h}{lop}}{\newfloat{codelisting}{h}{lop}[chapter]}
+\floatname{codelisting}{Listing}
+\newcommand*\listoflistings{\listof{codelisting}{List of Listings}}
+\makeatother
+\makeatletter
+\makeatother
+\makeatletter
+\@ifpackageloaded{caption}{}{\usepackage{caption}}
+\@ifpackageloaded{subcaption}{}{\usepackage{subcaption}}
+\makeatother
+\usepackage{bookmark}
+\IfFileExists{xurl.sty}{\usepackage{xurl}}{} % add URL line breaks if available
+\urlstyle{same}
+\hypersetup{
+  pdftitle={Jesus Javier Biurrun Bandala},
+  colorlinks=true,
+  linkcolor={blue},
+  filecolor={Maroon},
+  citecolor={Blue},
+  urlcolor={Blue},
+  pdfcreator={LaTeX via pandoc}}
+
+
+\title{Jesus Javier Biurrun Bandala}
+\usepackage{etoolbox}
+\makeatletter
+\providecommand{\subtitle}[1]{% add subtitle to \maketitle
+  \apptocmd{\@title}{\par {\large #1 \par}}{}{}
+}
+\makeatother
+\subtitle{Curriculum Vitae}
+\author{}
+\date{2025-10-12}
+\begin{document}
+\maketitle
+
+
+\textbf{Email:} jesus\_biurrun@hotmail.com \textbar{} \textbf{Phone:}
++61 450 321 454 \textbar{} \textbf{Location:} Melbourne, VIC 3004\\
+\textbf{LinkedIn:}
+\href{https://www.linkedin.com/in/jesus-biurrun/}{linkedin.com/in/jesus-biurrun}
+\textbar{} \textbf{GitHub:}
+\href{https://github.com/SlothGodCh}{github.com/SlothGodCh}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Professional Summary}\label{professional-summary}
+
+Master's student in Business Analytics at Monash University with
+consulting experience delivering data-driven solutions and project
+management for multinational clients. Skilled in financial modelling,
+advanced Excel (pivot tables, macros, forecasting), and CRM systems,
+with a strong foundation in Agile and Waterfall methodologies.
+Experienced in preparing project reports, managing budgets, and
+coordinating cross-functional teams across regions. Certified Six Sigma
+Black Belt and CAPM, with a proven ability to support end-to-end project
+delivery, stakeholder engagement, and continuous improvement.
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Skills}\label{skills}
+
+\subsubsection{Data Analytics \&
+Programming}\label{data-analytics-programming}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Tools:} Power BI, SQL, R, Python
+\item
+  \textbf{Applications:} Data manipulation, analysis, data governance,
+  data migration, automation
+\end{itemize}
+
+\subsubsection{Consulting \& Strategy}\label{consulting-strategy}
+
+\begin{itemize}
+\tightlist
+\item
+  Business Analytics, Process Optimisation, Category Strategy, Market
+  Intelligence, Digital Transformation
+\end{itemize}
+
+\subsubsection{Advanced Excel}\label{advanced-excel}
+
+\begin{itemize}
+\tightlist
+\item
+  Expertise in data analysis, financial modeling, and complex reporting
+  using pivot tables, macros, and advanced formulas
+\end{itemize}
+
+\subsubsection{Project Management}\label{project-management}
+
+\begin{itemize}
+\tightlist
+\item
+  End-to-end project management ensuring on-time delivery and cross-team
+  collaboration
+\item
+  Certified Associate in Project Management (CAPM) by PMI
+\end{itemize}
+
+\subsubsection{Process \& Change
+Management}\label{process-change-management}
+
+\begin{itemize}
+\tightlist
+\item
+  Lean Six Sigma Black Belt
+\item
+  Process optimization, stakeholder engagement, change management
+  frameworks
+\end{itemize}
+
+\subsubsection{UX \& Research}\label{ux-research}
+
+\begin{itemize}
+\tightlist
+\item
+  Wireframing, competitive analysis, customer workshops, survey design
+\end{itemize}
+
+\subsubsection{Agile Delivery \& Product
+Management}\label{agile-delivery-product-management}
+
+\begin{itemize}
+\tightlist
+\item
+  JIRA, Confluence, user stories, backlog refinement, product
+  requirements documents (PRDs), GTM strategies
+\end{itemize}
+
+\subsubsection{Languages}\label{languages}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Spanish} (Native), \textbf{English} (Native), \textbf{French}
+  (Advanced), \textbf{German} (Intermediate), \textbf{Italian}
+  (Intermediate), \textbf{Portuguese} (Conversational)
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Education}\label{education}
+
+\subsubsection{Master's in Business
+Analytics}\label{masters-in-business-analytics}
+
+\textbf{Monash University} \textbar{} Melbourne, Australia \textbar{}
+December 2026 (In Progress)
+
+\subsubsection{Bachelor's in Chemical
+Engineering}\label{bachelors-in-chemical-engineering}
+
+\textbf{Minor in Business Management}\\
+\textbf{Monterrey Institute of Technology and Higher Education (ITESM)}
+\textbar{} Mexico \textbar{} December 2022
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Professional Experience}\label{professional-experience}
+
+\subsubsection{Consulting Associate}\label{consulting-associate}
+
+\textbf{GEP Consulting} \textbar{} Mexico City, Mexico \textbar{} 2022
+-- 2025
+
+GEP is a consulting firm offering software, strategy, and managed
+services to help enterprises transform their procurement and supply
+chain operations with AI.
+
+\textbf{Internal Promotion:}
+
+\begin{itemize}
+\tightlist
+\item
+  Led cross-functional teams across North and Latin America in
+  restructuring and implementing procurement processes, applying change
+  management to drive adoption and efficiency
+\item
+  Developed sourcing strategies leveraging advanced analytics and Agile
+  delivery practices, achieving measurable supply chain optimization
+\item
+  Applied AI and ML tools (GEP SMART, Power BI) to forecast trends,
+  supporting product and process innovation
+\item
+  Facilitated UX-focused workshops and requirements gathering sessions
+  to align stakeholders and create actionable solutions
+\item
+  Designed dashboards and reports to strengthen data governance and
+  decision-making
+\item
+  Developed and executed sourcing strategies leveraging advanced
+  analytics, achieving significant supply chain optimization and
+  improved decision-making
+\item
+  Facilitated client workshops and cross-departmental meetings to ensure
+  buy-in for innovative solutions, aligning with stakeholder objectives
+  and strategic goals
+\end{itemize}
+
+\subsubsection{Consulting Analyst}\label{consulting-analyst}
+
+\textbf{GEP Consulting} \textbar{} Mexico City, Mexico \textbar{} 2022
+-- 2023
+
+\begin{itemize}
+\tightlist
+\item
+  Analyzed large datasets to identify procurement savings for leading
+  retail companies, presenting actionable recommendations to senior
+  management
+\item
+  Key accounts: Walmart, Johnson \& Johnson, Bayer
+\item
+  Developed and implemented eAuction strategies, optimizing procurement
+  operations and delivering cost reductions aligned with fluctuating
+  market conditions
+\item
+  Conducted risk analysis for a transatlantic pharmaceutical firm,
+  deploying mitigation strategies to address key risks and capitalize on
+  opportunities
+\item
+  Leveraged market intelligence to create and refine category
+  strategies, contributing to significant improvements in client savings
+\end{itemize}
+
+\textbf{Key Achievements:}
+
+\begin{itemize}
+\tightlist
+\item
+  Increased eAuction results by 15\%, leading to 1.1 BMXN in savings and
+  10\% improvement in stakeholder management (2024)
+\item
+  Reduced procurement process turnaround from 52 days to 7 days for
+  three key events, providing substantial and immediate savings for the
+  client
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Leadership \& Involvement}\label{leadership-involvement}
+
+\subsubsection{Committee Member, CAG in Business
+Development}\label{committee-member-cag-in-business-development}
+
+\textbf{GEP Consulting} \textbar{} January 2023 -- 2025
+
+\begin{itemize}
+\tightlist
+\item
+  Actively contributed to strategic planning with a focus on business
+  development initiatives and growth opportunities
+\item
+  Conducted market research and trend analysis, developing strategies
+  and providing insights on global market developments
+\item
+  Supported the company's competitive positioning and long-term growth
+  objectives
+\end{itemize}
+
+\subsubsection{Member, GEP SPORTS}\label{member-gep-sports}
+
+\textbf{GEP Consulting} \textbar{} September 2022 -- 2025
+
+\begin{itemize}
+\tightlist
+\item
+  Partnered with internal HR team to design and implement initiatives
+  promoting physical activity
+\item
+  Led weekly sports events that strengthened team cohesion and supported
+  employee well-being
+\item
+  Established sports leagues and workplace challenges, fostering
+  inclusivity and enhancing employee engagement
+\end{itemize}
+
+\subsubsection{Member, GEP Social
+Committee}\label{member-gep-social-committee}
+
+\textbf{GEP Consulting} \textbar{} September 2022 -- 2025
+
+\begin{itemize}
+\tightlist
+\item
+  Coordinated social events and off-site activities that strengthened
+  team relationships and built networks across departments
+\item
+  Developed initiatives providing valuable networking opportunities in
+  relaxed settings
+\item
+  Fostered cross-functional collaboration and promoted a more connected
+  workplace culture
+\end{itemize}
+
+\subsubsection{Student Leadership
+(University)}\label{student-leadership-university}
+
+\textbf{Member, IMEF University Society} \textbar{} 2019 -- 2020
+
+\begin{itemize}
+\tightlist
+\item
+  Coordinated event planning, secured high-profile speakers, and
+  collaborated across teams to deliver successful events
+\end{itemize}
+
+\textbf{Finance Department, SALIQ} \textbar{} 2018 -- 2019
+
+\begin{itemize}
+\tightlist
+\item
+  Managed budgets efficiently and strengthened sponsorship networks to
+  enhance funding
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{Certifications}\label{certifications}
+
+\begin{itemize}
+\tightlist
+\item
+  \textbf{Artificial Intelligence and Machine Learning}: AI for Future
+  Professionals 2024, Santander Open Academy, 2024
+\item
+  \textbf{Six Sigma Black Belt}, University of Georgia, 2024
+\item
+  \textbf{Leadership Development for Engineers}, Rice University, 2024
+\item
+  \textbf{Engineering Project Management}, Rice University, 2024
+\item
+  \textbf{Leverage Data Science for a More Agile Supply Chain}, UCI,
+  2024
+\item
+  \textbf{Certified Associate in Project Management (CAPM)}, Project
+  Management Institute, 2022
+\item
+  \textbf{Internal Auditor Certificate ISO 22000:2018 and ISO
+  9001:2015}, Applus, 2022
+\end{itemize}
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\subsection{References}\label{references}
+
+Available upon request
+
+\begin{center}\rule{0.5\linewidth}{0.5pt}\end{center}
+
+\emph{Last updated: \texttt{r\ format(Sys.Date(),\ "\%B\ \%Y")}}
+
+
+
+
+\end{document}
