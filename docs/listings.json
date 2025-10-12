@@ -1,9 +1,5 @@
 [
   {
-    "listing": "/posts/posts.html",
-    "items": []
-  },
-  {
     "listing": "/posts.html",
     "items": [
       "/posts/CV/index.html",
