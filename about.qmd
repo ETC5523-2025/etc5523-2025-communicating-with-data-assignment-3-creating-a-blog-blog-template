@@ -16,7 +16,7 @@ about:
       aria-label: LinkedIn Profile
     - icon: envelope
       text: Email
-      href: mailto:jesus_biurrun@hotmail.com
+      href: mailto:jesusbiurrun@hotmail.com
       aria-label: Email Contact
 format:
   html:
@@ -79,4 +79,4 @@ I have worked at **GEP Consulting**, delivering data-driven solutions that optim
 
 - Advanced business analytics with R, Python, and Quarto
 - Publishing high-quality, reproducible reports
-- Building collaborative, transparent workflows to empower data-driven decision making
+- Building

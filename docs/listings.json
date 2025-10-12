@@ -7,16 +7,14 @@
     "listing": "/posts.html",
     "items": [
       "/posts/CV/index.html",
-      "/posts/FirstPost-20251012/FirstPost-20251012.html",
-      "/posts/FirstPost-20251012/welcome/index.html"
+      "/posts/FirstPost-20251012/FirstPost-20251012.html"
     ]
   },
   {
     "listing": "/index.html",
     "items": [
       "/posts/CV/index.html",
-      "/posts/FirstPost-20251012/FirstPost-20251012.html",
-      "/posts/FirstPost-20251012/welcome/index.html"
+      "/posts/FirstPost-20251012/FirstPost-20251012.html"
     ]
   }
 ]

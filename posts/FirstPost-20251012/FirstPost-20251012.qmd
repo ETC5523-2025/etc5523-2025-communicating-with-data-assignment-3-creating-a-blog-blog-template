@@ -37,7 +37,39 @@ The sheer scale of the burden for Germany in 2011 was significant:
 - **Deaths:** Approximately 16,200 attributable deaths  
 - **DALYs:** Approximately 249,000 DALYs
 
-When compared per capita to the EU/EEA average, the health loss is clear: Germany's burden was estimated at **308.2 DALYs per 100,000 population**, slightly higher than the EU/EEA average of 290.0 DALYs per 100,000 [@zacher2019]. Overall, Germany's rates were **1.27 times higher for incidence** and **1.29 times higher for deaths** compared to the EU/EEA average, as demonstrated in @fig-burden.
+@tbl-eu-compare presents the comparative burden metrics between Germany and the EU/EEA average, demonstrating Germany's elevated rates across multiple indicators.
+
+
+```{r}
+#| label: tbl-eu-compare
+#| tbl-cap: "Germany vs EU/EEA burden metrics per 100,000 population. Data source: Zacher et al. (2019)."
+#| echo: false
+#| warning: false
+#| message: false
+
+library(dplyr)
+library(knitr)
+library(kableExtra)
+
+burden_comparison <- data.frame(
+Metric = c("DALYs / 100k", "Incidence ratio", "Deaths ratio", "DALY ratio"),
+Germany = c("308 (221–416)", "1.27× EU/EEA", "1.29× EU/EEA", "1.06× EU/EEA"),
+EU_EEA = c("290 (215–377)", "—", "—", "—"),
+Interpretation = c("Slightly higher in Germany", "Elevated incidence", "Elevated mortality", "Elevated burden")
+)
+
+kable(burden_comparison,
+col.names = c("Metric", "Germany", "EU/EEA", "Interpretation"),
+align = c("l", "c", "c", "l")) %>%
+kable_styling(bootstrap_options = c("striped", "hover"),
+full_width = FALSE,
+position = "left") %>%
+column_spec(1, bold = TRUE) %>%
+row_spec(0, bold = TRUE, background = "#2C7A7B", color = "white")
+```
+
+
+As shown in @tbl-eu-compare, Germany's burden was estimated at **308.2 DALYs per 100,000 population**, slightly higher than the EU/EEA average of 290.0 DALYs per 100,000 [@zacher2019]. Overall, Germany's rates were **1.27 times higher for incidence** and **1.29 times higher for deaths** compared to the EU/EEA average, as demonstrated in @fig-burden.
 
 ![Annual number of healthcare-associated infections plotted against the annual number of attributable deaths for five types of healthcare-associated infections in Germany, 2011. Bubble sizes are proportional to annual numbers of DALYs. BSI: healthcare-associated primary bloodstream infection; CDI: healthcare-associated Clostridioides difficile infection; DALY: disability-adjusted life year; HAI: healthcare-associated infection; HAP: healthcare-associated pneumonia; SSI: surgical site infection; UTI: healthcare-associated urinary tract infection. Data source: @zacher2019.](images/Figure2.png){#fig-infections}
 
@@ -58,8 +90,6 @@ The scaling effect is critical here. Germany possesses the highest number of cur
 ## Identifying the Biggest Threats
 
 Not all HAIs contribute equally to the national burden. The severity mix is crucial in explaining the overall DALY distribution, as clearly visualized in @fig-infections.
-
-As shown in @fig-infections, the relationship between infection frequency and mortality reveals important patterns for prioritizing intervention strategies.
 
 ### Urinary Tract Infections (UTIs)
 
@@ -85,9 +115,11 @@ Germany's experience highlights that policy efforts must be dual-pronged to redu
 
 ## Conclusion
 
-By addressing both clinical hygiene and system-level utilization patterns, Germany, and other countries facing similar challenges, can significantly reduce the strain that preventable hospital infections place on patients and the healthcare system. The paradox demonstrated in @fig-burden shows that excellence in hospital-level infection control must be complemented by thoughtful healthcare system design to achieve optimal population health outcomes.
+Germany's healthcare-associated infection paradox reveals a critical insight for public health policy: excellence in hospital-level infection control does not automatically translate to optimal population health outcomes when system-level factors remain unaddressed. The evidence presented in @tbl-eu-compare and @fig-burden demonstrates that despite Germany's effective in-hospital hygiene measures, the nation's exceptionally high hospitalization rates amplify HAI impacts across the population, resulting in burden metrics that exceed EU/EEA averages.
 
-The bubble chart visualization in @fig-infections provides a powerful tool for understanding the trade-offs between infection frequency and severity, enabling evidence-based prioritization of prevention resources toward the infections that contribute most to the overall disease burden.
+This analysis underscores the importance of addressing both clinical and systemic factors simultaneously. The visualization in @fig-infections provides healthcare policymakers with a clear framework for prioritizing interventions: while UTIs dominate case numbers, high-mortality infections like HAP and BSI drive the majority of the disease burden. By combining targeted infection prevention for high-impact pathogens with strategic reductions in avoidable hospitalizations—particularly among vulnerable populations—Germany and other countries with similar healthcare utilization patterns can achieve meaningful reductions in the overall burden of healthcare-associated infections.
+
+The methodological approach demonstrated by @zacher2019, integrating prevalence data with population-level burden estimates through the BHAI R package, offers a replicable model for countries seeking evidence-based strategies to combat preventable hospital infections. Moving forward, strengthening national surveillance systems and maintaining transparency in outcome tracking will be essential for refining interventions and achieving sustained improvements in patient safety and public health.
 
 ## References
 

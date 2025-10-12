@@ -1,22 +1,56 @@
 /* ========================================
-   Custom Dark Theme - Inspired by Header Design
+   Custom Dark Theme
    Color Palette: Teal (#2C7A7B), Dark Navy (#1A202C),
    Charcoal (#2D3748), Light Teal (#81E6D9)
    ======================================== */
 
 /* ===== Root Variables ===== */
 :root {
-  --primary-color: #2C7A7B;        /* Teal from your header */
-  --secondary-color: #81E6D9;      /* Light teal accent */
-  --dark-bg: #1A202C;              /* Dark navy background */
-  --darker-bg: #0F1419;            /* Deeper black */
-  --card-bg: #2D3748;              /* Card/section background */
-  --text-primary: #F7FAFC;         /* Off-white text */
-  --text-secondary: #E2E8F0;       /* Lighter gray text */
-  --border-color: #4A5568;         /* Subtle borders */
-  --accent-color: #38B2AC;         /* Bright teal for highlights */
+  --primary-color: #2C7A7B;
+  --secondary-color: #81E6D9;
+  --dark-bg: #1A202C;
+  --darker-bg: #0F1419;
+  --card-bg: #2D3748;
+  --text-primary: #F7FAFC;
+  --text-secondary: #E2E8F0;
+  --border-color: #4A5568;
+  --accent-color: #38B2AC;
 }
 
+/* ========================================
+   FORCE LEFT ALIGNMENT FOR ABOUT PAGE
+   ======================================== */
+
+/* Override jolla template centering*/
+.about-entity .about-contents,
+.about-entity .about-contents p,
+.about-entity .about-contents div,
+.about-entity .about-contents ul,
+.about-entity .about-contents ol,
+.about-entity .about-contents li {
+  text-align: left !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+}
+
+/* Keep headings left-aligned */
+.about-entity .about-contents h1,
+.about-entity .about-contents h2,
+.about-entity .about-contents h3,
+.about-entity .about-contents h4 {
+  text-align: left !important;
+}
+
+/* Keep profile section centered */
+.about-entity .about-image,
+.about-entity .about-sep {
+  text-align: center !important;
+}
+
+/* Keep social links centered */
+.about-links {
+  text-align: center !important;
+}
 /* ===== Global Styles ===== */
 body {
   background-color: var(--dark-bg) !important;
@@ -136,10 +170,39 @@ a:hover {
 .about-entity .about-image {
   border: 3px solid var(--primary-color);
   box-shadow: 0 4px 8px rgba(44, 122, 123, 0.3);
+  text-align: center;
 }
 
+/* About page title - keep centered */
+.about-entity .about-sep {
+  text-align: center !important;
+}
+
+/* About page main content - justify text */
+.about-entity .about-contents {
+  text-align: justify !important;
+  text-justify: inter-word;
+}
+
+/* About page headings - left align */
+.about-entity .about-contents h1,
+.about-entity .about-contents h2,
+.about-entity .about-contents h3 {
+  text-align: left !important;
+}
+
+/* About page paragraphs and lists - justify */
+.about-entity .about-contents p,
+.about-entity .about-contents ul,
+.about-entity .about-contents ol {
+  text-align: justify !important;
+  text-justify: inter-word;
+}
+
+/* Keep links section centered */
 .about-links {
   margin-top: 1.5rem;
+  text-align: center !important;
 }
 
 .about-link {
@@ -289,21 +352,6 @@ footer {
   color: var(--text-primary);
 }
 
-/* ===== Responsive Adjustments ===== */
-@media (max-width: 768px) {
-  .navbar {
-    padding: 0.5rem 1rem;
-  }
-
-  .quarto-title-banner {
-    padding: 2rem 0 !important;
-  }
-
-  .card,
-  .listing-item {
-    padding: 1rem;
-  }
-}
 /* ===== CV Download Section ===== */
 .cv-download-section {
   background: linear-gradient(135deg, var(--card-bg) 0%, var(--darker-bg) 100%);
@@ -376,8 +424,21 @@ footer {
   color: var(--secondary-color);
 }
 
-/* Responsive Design for CV Buttons */
+/* ===== Responsive Adjustments ===== */
 @media (max-width: 768px) {
+  .navbar {
+    padding: 0.5rem 1rem;
+  }
+
+  .quarto-title-banner {
+    padding: 2rem 0 !important;
+  }
+
+  .card,
+  .listing-item {
+    padding: 1rem;
+  }
+
   .cv-buttons {
     flex-direction: column;
   }
